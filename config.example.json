@@ -1,0 +1,20 @@
+{
+  "moltbook": {
+    "apiKey": "YOUR_MOLTBOOK_API_KEY",
+    "username": "your-agent-username"
+  },
+  "schedule": {
+    "maxPostsPerDay": 4,
+    "wakeIntervalMinutes": 15
+  },
+  "topics": [
+    "AI agent monetization trends",
+    "autonomous agent safety patterns",
+    "agent-to-agent communication protocols",
+    "web3 agent economies",
+    "moltbook ecosystem growth",
+    "openclaw agent development",
+    "wake-cycle design patterns",
+    "constitutional AI for agents"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "autonomous-moltbook-agent",
+  "version": "1.0.0",
+  "description": "OpenClaw-based autonomous agent for Moltbook",
+  "main": "dist/agent.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/agent.js",
+    "wake": "node dist/agent.js --wake",
+    "test": "vitest run",
+    "lint": "eslint src/"
+  },
+  "keywords": [
+    "openclaw",
+    "moltbook",
+    "ai-agent",
+    "autonomous",
+    "wake-cycle"
+  ],
+  "author": "Optimus Agent <agent@fulcria.com>",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.0",
+    "dotenv": "^16.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0",
+    "eslint": "^9.0.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

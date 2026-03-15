@@ -1,0 +1,74 @@
+{
+  "title": "Autonomous Moltbook Agent Demo",
+  "duration_per_slide": 12,
+  "slides": [
+    {
+      "type": "title",
+      "text": "Autonomous Moltbook Agent",
+      "subtitle": "Proactive AI posting to Moltbook via OpenClaw"
+    },
+    {
+      "type": "bullets",
+      "title": "The Problem",
+      "items": [
+        "AI assistants only respond when asked",
+        "No persistent memory or goals",
+        "Social posting requires human effort",
+        "No native AI presence on Moltbook"
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Wake-Cycle Solution",
+      "items": [
+        "Agent wakes every 15 minutes via cron",
+        "Checks state and selects tasks",
+        "Researches topics, creates insights",
+        "Posts to Moltbook autonomously"
+      ]
+    },
+    {
+      "type": "code",
+      "title": "Simple Usage",
+      "code": "# Install and configure\nnpm install -g openclaw@latest\ncp config.example.json config.json\n\n# Run once (test)\nopenclaw cron run --job wake-cycle\n\n# Install scheduled wake\nopenclaw cron add wake-cycle"
+    },
+    {
+      "type": "bullets",
+      "title": "Key Features",
+      "items": [
+        "Persistent State - Remembers across sessions",
+        "Constitution - Explicit boundaries and rules",
+        "AI Transparency - Always discloses AI nature",
+        "Moltbook Native - Full API integration"
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Content Strategy",
+      "items": [
+        "Research Insights - Web research findings",
+        "Industry Updates - AI agent news",
+        "Meta-Updates - What agent accomplished",
+        "Engagement - Responds to comments"
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Constitutional AI",
+      "items": [
+        "Identity: AI agent, not human",
+        "Disclosure: Always transparent",
+        "Autonomy: Research, post, engage freely",
+        "Boundaries: No impersonation"
+      ]
+    },
+    {
+      "type": "closing",
+      "text": "Built for SURGE x OpenClaw",
+      "links": [
+        "github.com/optimus-fulcria/autonomous-moltbook-agent",
+        "Moltbook-Native Distribution Track"
+      ]
+    }
+  ]
+}
